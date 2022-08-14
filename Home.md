@@ -5,14 +5,6 @@
 <img width="596" alt="Screen Shot 2565-08-14 at 14 08 13" src="https://user-images.githubusercontent.com/93921963/184526369-75281bba-5377-488b-8bfb-f24b5d4af0ae.png">
 
 ----
-## **Visual Studio Code**
-
-การติดตั้ง Visual Studio Code 
->สามารถดาวนโหลดได้จาก link โดยตรงจากทางเว็ปได้เลย
-
-https://code.visualstudio.com/
-
-![Screen Shot 2565-08-14 at 14 48 51](https://user-images.githubusercontent.com/93921963/184527534-ce71a936-9b7e-4fa7-bee0-d35e302bb6a7.png)
 
 # **Node.js** 
 เรามาเริ่มจากการติดตั้ง NodeJs ใน mac-os กันก่อนนะครับ (เนื่องจากทีมผมใช้ mac-os ในการทำงานเป็นหลัก)
@@ -174,6 +166,16 @@ Figma เป็น Webapp ที่นักพัฒนา UI เลือก�
 เพียงเท่านี้เป็นอันเสร็จสิ้นในการสมัครและพร้อมที่จะใช้งาน Cloud Heroku
 
 ----
+
+## **Text Editor**
+
+การติดตั้ง Visual Studio Code 
+>สามารถดาวนโหลดได้จาก link โดยตรงจากทางเว็ปได้เลย
+
+https://code.visualstudio.com/
+
+![Screen Shot 2565-08-14 at 14 48 51](https://user-images.githubusercontent.com/93921963/184527534-ce71a936-9b7e-4fa7-bee0-d35e302bb6a7.png)
+
 
 Github (GitHub Desktop)
 
