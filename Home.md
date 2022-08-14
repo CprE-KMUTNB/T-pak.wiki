@@ -167,7 +167,7 @@ Figma เป็น Webapp ที่นักพัฒนา UI เลือก�
 
 ----
 
-## **Text Editor**
+# **Text Editor**
 
 การติดตั้ง Visual Studio Code 
 >สามารถดาวนโหลดได้จาก link โดยตรงจากทางเว็ปได้เลย
