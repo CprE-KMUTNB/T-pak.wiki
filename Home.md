@@ -144,8 +144,9 @@ Figma เป็น Webapp ที่นักพัฒนา UI เลือก�
 
 > 3.ไปที่หน้า New design file
 
-> 4.ไปที่หน้า Frame แล้วสร้างกรอปขึ้นมา กำหนดขนาด 1920*1080 ตาม design หน้าจอ
+<img width="625" alt="Screen Shot 2565-08-14 at 14 52 14" src="https://user-images.githubusercontent.com/93921963/184527639-5e8ca182-fbb1-4a3c-929c-530953ec88b4.png">
 
+> 4.ไปที่หน้า Frame แล้วสร้างกรอปขึ้นมา กำหนดขนาด 1920*1080 ตาม design หน้าจอ
 
 
 <img width="626" alt="Screen Shot 2565-08-14 at 14 42 59" src="https://user-images.githubusercontent.com/93921963/184527351-0ea00778-0ce8-4cee-90aa-f5385a681a41.png">
@@ -155,10 +156,9 @@ Figma เป็น Webapp ที่นักพัฒนา UI เลือก�
 
 ----
 
-# ** Cloud for App Deployment**
+# Cloud for App Deployment
 
-# **Heroku **
-ทางทีมเราจะใช้ Heroku โดยข้อดีของ Heroku คือ Deploy ฟรีสำหรับการทดลอง และรองรับการใช้งานหลากหลายภาษา และรองรับการใช้งาน database ที่มากมาย
+ทางทีมเราจะใช้ **Heroku** โดยข้อดีของ Heroku คือ Deploy ฟรีสำหรับการทดลอง และรองรับการใช้งานหลากหลายภาษา และรองรับการใช้งาน database ที่มากมาย
 
 ## การติดตั้ง Heroku
 
@@ -172,6 +172,10 @@ Figma เป็น Webapp ที่นักพัฒนา UI เลือก�
 <img width="577" alt="Screen Shot 2565-08-14 at 14 46 42" src="https://user-images.githubusercontent.com/93921963/184527447-3b242503-cbd8-4abd-93eb-642017bed94a.png">
 
 เพียงเท่านี้เป็นอันเสร็จสิ้นในการสมัครและพร้อมที่จะใช้งาน Cloud Heroku
+
+----
+
+
 
 
 
