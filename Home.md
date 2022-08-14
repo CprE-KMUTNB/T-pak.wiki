@@ -179,6 +179,7 @@ https://code.visualstudio.com/
 # **Source code control**
 
 **Github (GitHub Desktop)**
+เราใช้ GitHub desktop ในการอัปเดตโค๊ดลงgithubเพื่อให้เพื่อนร่วมทีมสามารถนำ code ที่เราอัพเดทแล้วไปใช้งานต่อได้เลย
 
 
 ![Screen Shot 2565-08-14 at 15 07 59](https://user-images.githubusercontent.com/93921963/184528174-d6760484-5ab1-474d-a124-36de0fc472f5.png)
