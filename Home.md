@@ -5,6 +5,14 @@
 <img width="596" alt="Screen Shot 2565-08-14 at 14 08 13" src="https://user-images.githubusercontent.com/93921963/184526369-75281bba-5377-488b-8bfb-f24b5d4af0ae.png">
 
 ----
+## **Visual Studio Code**
+
+การติดตั้ง Visual Studio Code 
+>สามารถดาวนโหลดได้จาก link โดยตรงจากทางเว็ปได้เลย
+
+https://code.visualstudio.com/
+
+![Screen Shot 2565-08-14 at 14 48 51](https://user-images.githubusercontent.com/93921963/184527534-ce71a936-9b7e-4fa7-bee0-d35e302bb6a7.png)
 
 # **Node.js** 
 เรามาเริ่มจากการติดตั้ง NodeJs ใน mac-os กันก่อนนะครับ (เนื่องจากทีมผมใช้ mac-os ในการทำงานเป็นหลัก)
@@ -132,26 +140,9 @@ Figma เป็น Webapp ที่นักพัฒนา UI เลือก�
 ## การติดตั้ง figma
 > 1.เพียงแค่เข้าเว็ป figma link:https://www.figma.com/
 
-
-<img width="1425" alt="Screen Shot 2565-08-14 at 14 40 25" src="https://user-images.githubusercontent.com/93921963/184527291-88a95a5c-58af-4bf0-87ec-97d6b601ce8e.png">
-
-
-
 > 2.ทำการสมัครลงทะเบียน ฟรี
 
-
-
-<img width="1437" alt="Screen Shot 2565-08-14 at 14 41 40" src="https://user-images.githubusercontent.com/93921963/184527311-41f54200-b7f9-4795-a1eb-0359491ea6ec.png">
-
-
-
 > 3.ไปที่หน้า New design file
-
-
-
-<img width="623" alt="Screen Shot 2565-08-14 at 14 42 29" src="https://user-images.githubusercontent.com/93921963/184527336-158a0a48-148a-4004-8fe1-f0a637ff3a05.png">
-
-
 
 > 4.ไปที่หน้า Frame แล้วสร้างกรอปขึ้นมา กำหนดขนาด 1920*1080 ตาม design หน้าจอ
 
@@ -164,13 +155,23 @@ Figma เป็น Webapp ที่นักพัฒนา UI เลือก�
 
 ----
 
-#** Cloud for App Deployment**
+# ** Cloud for App Deployment**
 
 # **Heroku **
 ทางทีมเราจะใช้ Heroku โดยข้อดีของ Heroku คือ Deploy ฟรีสำหรับการทดลอง และรองรับการใช้งานหลากหลายภาษา และรองรับการใช้งาน database ที่มากมาย
-การติดตั้ง Heroku
+
+## การติดตั้ง Heroku
+
+> 1.เข้าไปที่เว็ปไซต์ Heroku link:https://www.heroku.com/
+
+> 2.สมัคร user account ฟรี
+
+> 3.หลังจากนั้นเข้าสู่หน้า Deploy project ได้เลย
 
 
+<img width="577" alt="Screen Shot 2565-08-14 at 14 46 42" src="https://user-images.githubusercontent.com/93921963/184527447-3b242503-cbd8-4abd-93eb-642017bed94a.png">
+
+เพียงเท่านี้เป็นอันเสร็จสิ้นในการสมัครและพร้อมที่จะใช้งาน Cloud Heroku
 
 
 
